@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://app.local; style-src https://app.local; img-src https://doc.local https: data:; base-uri https://doc.local">
+<link rel="stylesheet" href="https://app.local/app.css">
+<link rel="stylesheet" href="https://app.local/lib/github.min.css" media="(prefers-color-scheme: light)">
+<link rel="stylesheet" href="https://app.local/lib/github-dark.min.css" media="(prefers-color-scheme: dark)">
+</head>
+<body class="preview">
+<header>
+  <button id="open">Open</button>
+  <button data-view="preview">Preview</button>
+  <button data-view="source">Source</button>
+  <button data-view="split">Split</button>
+  <span id="path">Drop a .md file here, or press Ctrl+O</span>
+</header>
+<main>
+  <pre id="source"><code class="language-markdown"></code></pre>
+  <article id="preview"></article>
+</main>
+<script src="https://app.local/lib/highlight.min.js"></script>
+<script src="https://app.local/app.js"></script>
+</body>
+</html>

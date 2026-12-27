@@ -1,0 +1,28 @@
+:root { color-scheme: light dark; --bg:#fff; --fg:#1f2328; --soft:#f6f8fa; --line:#d0d7de; --link:#0969da; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#0d1117; --fg:#e6edf3; --soft:#161b22; --line:#30363d; --link:#4493f8; }
+}
+* { box-sizing: border-box; }
+body { margin:0; height:100vh; display:flex; flex-direction:column; background:var(--bg); color:var(--fg); font:15px/1.6 "Segoe UI",Tahoma,sans-serif; }
+header { display:flex; gap:6px; align-items:center; padding:6px 10px; background:var(--soft); border-bottom:1px solid var(--line); }
+button { font:13px "Segoe UI"; padding:3px 12px; background:var(--bg); color:var(--fg); border:1px solid var(--line); border-radius:6px; cursor:pointer; }
+#path { margin-left:8px; opacity:.6; font-size:12px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+body.preview [data-view=preview], body.source [data-view=source], body.split [data-view=split] { border-color:var(--link); color:var(--link); }
+main { flex:1; display:flex; min-height:0; }
+#source, #preview { flex:1; min-width:0; overflow:auto; margin:0; padding:20px 28px; }
+.preview #source, .source #preview { display:none; }
+.split #source { border-right:1px solid var(--line); }
+#source code { white-space:pre-wrap; background:none; padding:0; }
+pre, code { font-family:"Cascadia Code",Consolas,monospace; font-size:13px; }
+:not(pre) > code { background:var(--soft); padding:2px 5px; border-radius:4px; }
+.code { position:relative; }
+.code pre { background:var(--soft); border:1px solid var(--line); border-radius:8px; overflow:auto; }
+.code code.hljs { background:none; padding:14px; }
+.copy { position:absolute; top:6px; right:6px; opacity:0; }
+.code:hover .copy { opacity:1; }
+h1,h2 { border-bottom:1px solid var(--line); padding-bottom:4px; }
+a { color:var(--link); }
+img { max-width:100%; }
+table { border-collapse:collapse; display:block; overflow:auto; }
+td,th { border:1px solid var(--line); padding:5px 12px; }
+blockquote { margin:0; padding:0 14px; border-inline-start:4px solid var(--line); opacity:.8; }
